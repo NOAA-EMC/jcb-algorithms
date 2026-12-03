@@ -7,7 +7,7 @@ cost function:
   time window:
     begin: '{{window_begin}}'
     length: '{{window_length}}'
-  subwindow: '{{window_length}}'
+  subwindow: '{{ subwindow | default(window_length) }}'
   parallel subwindows: false
 
   geometry:
